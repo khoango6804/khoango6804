@@ -22,12 +22,19 @@
 
 ## ⚙️ Tech Arsenal
 
+I build and evaluate AI systems for computer vision and sequence modeling. I also use mathematical optimization to solve problems with hard constraints, and I use scripted benchmarks to measure what each change improves.
 
-![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white&style=flat) 
-![R](https://img.shields.io/badge/-R-276DC3?logo=r&logoColor=white&style=flat) 
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=white&style=flat) 
-![SQL](https://img.shields.io/badge/-SQL-003B57?logo=postgresql&logoColor=white&style=flat) 
-![Java](https://img.shields.io/badge/-Java-007396?logo=java&logoColor=white&style=flat)
+| Focus | Tools and experience |
+| --- | --- |
+| **Programming** | Python, C, C++, SQL, R, JavaScript, Java |
+| **Deep Learning** | PyTorch, NumPy, model training, fine-tuning, and evaluation |
+| **Computer Vision** | Object detection, handwritten text detection, and diffusion-based image generation |
+| **NLP and Sequence Modeling** | NLP and sequence-to-sequence models |
+| **Mathematical Optimization** | SciPy, HiGHS, mixed-integer linear programming, and set partitioning |
+| **Development and Reproducibility** | Git, GitHub, Linux, WSL 2, seeded experiments, and benchmark reporting |
+
+**In practice:** I reproduced Vidal’s C++ HGS-CVRP baseline on eight routing instances with ten seeds each, then added a Python route recombination step. It reduced cost on two of eight instances using routes from the same HGS runs. [HGS-CVRP reproduction and experiments](https://github.com/khoango6804/hgs-cvrp-reproduction)
+
 ---
 
 ## 🚀 Featured Projects
